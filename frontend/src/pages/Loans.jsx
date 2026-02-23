@@ -60,7 +60,7 @@ function Loans() {
           ))}
         </select>
 
-        <button>Borrow</button>
+        <button class="borrow-button">Borrow</button>
       </form>
 
       <table className="table">
@@ -80,7 +80,7 @@ function Loans() {
               <td>{l.returnedAt ? "Returned" : "Borrowed"}</td>
               <td>
                 {!l.returnedAt && (
-                  <button onClick={() => returnBook(l._id)}>Return</button>
+                  <button class="returb-button" onClick={() => returnBook(l._id)}>Return</button>
                 )}
               </td>
             </tr>

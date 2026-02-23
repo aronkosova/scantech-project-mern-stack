@@ -34,7 +34,7 @@ export default function Students() {
         {" "}
         <input value={email} onChange={e => setEmail(e.target.value)} placeholder="Email" />
         {" "}
-        <button type="submit">Add</button>
+        <button type="submit" class="submit-button">Add</button>
       </form>
 
       <ul>
@@ -42,7 +42,7 @@ export default function Students() {
           <li key={s._id}>
             {s.fullName} ({s.email})
             {" "}
-            <button onClick={() => removeStudent(s._id)}>Delete</button>
+            <button class="delete-button" onClick={() => removeStudent(s._id)}>Delete</button>
           </li>
         ))}
       </ul>
